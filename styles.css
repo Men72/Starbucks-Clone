@@ -132,7 +132,6 @@ body, html {
 }
 /* Text(1,2,3) Section */
 .txt-1-2-3 {
-  margin: 50px 0;
   background: #ffffff;
 }
 
@@ -475,3 +474,4 @@ hr {
   height: 120px;
   margin-right: 20px;
 }
+
